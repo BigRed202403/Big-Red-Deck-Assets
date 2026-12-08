@@ -1,7 +1,7 @@
 {
   "database_name": "Big Red Rider Feed",
-  "version": "6.32",
-  "updated_at": "2026-12-06T22:55:00-06:00",
+  "version": "6.33",
+  "updated_at": "2026-12-08T15:55:00-06:00",
   "week_start": "2026-12-13",
   "week_range": "December 13–20, 2026",
   "rules_locked": {
@@ -18,7 +18,7 @@
   "weekly_highlights": [
     "December 13 — Oklahoma City Thunder vs Toronto Raptors @ Paycom Center, 2:30 PM",
     "December 16 — Oklahoma City Thunder vs Sacramento Kings @ Paycom Center, 7 PM",
-    "December 17 — Sounds of the Season @ Yukon Fine Arts Center, 7:30–9:30 PM",
+    "December 13 — Norman Christmas Holiday Parade @ Downtown Norman, 6 PM",
     "December 18 — Boyz II Men @ Riverwind Casino, 8 PM",
     "December 18 — Grupo Duelo @ The Criterion, 8 PM",
     "December 19 — R&B ONLY LIVE @ The Criterion, 7:30 PM (18+)"
@@ -478,7 +478,8 @@
     },
     "Norman Holiday Events": {
       "special": [
-        "December 12 — Ugly Sweater Run at Legacy Park, 4 PM"
+        "December 11 — Winterfest, 6–9 PM; holiday market, tree lighting, drone show, and holiday activities",
+        "December 13 — Norman Christmas Holiday Parade, 6 PM; Main Street from Pickard Ave to James Garner Ave"
       ],
       "regular": []
     },
@@ -569,6 +570,13 @@
         "December 18–20 — Elf The Musical"
       ],
       "regular": []
+    },
+    "Moore Holiday Events": {
+      "special": [
+        "December 12 — Old Town Christmas Parade of Lights, 6 PM; street closures begin around 5:45 PM",
+        "Through January 1 — Christmas Light Show at The Station, nightly 6–10 PM"
+      ],
+      "regular": []
     }
   },
   "featured_this_weekend": [
@@ -640,6 +648,9 @@
     ]
   },
   "coming_up": [
+    "December 11 — Winterfest @ Downtown Norman, 6–9 PM",
+    "December 12 — Old Town Christmas Parade of Lights @ Old Town Moore, 6 PM",
+    "December 13 — Norman Christmas Holiday Parade @ Downtown Norman, 6 PM",
     "December 21 — Oklahoma Dreaming: The FLM Story @ Tower Theatre",
     "December 22 — Oklahoma City Thunder vs Detroit Pistons @ Paycom Center, 7 PM",
     "December 26 — Soft Hands @ Tower Theatre",
