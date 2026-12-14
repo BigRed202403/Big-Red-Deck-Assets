@@ -1,665 +1,112 @@
+Weekly json
+
 {
   "database_name": "Big Red Rider Feed",
-  "version": "6.33",
-  "updated_at": "2026-12-08T15:55:00-06:00",
-  "week_start": "2026-12-13",
-  "week_range": "December 13–20, 2026",
+  "version": "4.1",
+  "updated_at": "2026-07-14T20:45:00-05:00",
+  "week_start": "2026-07-13",
+  "week_range": "July 13–19, 2026",
+
   "rules_locked": {
-    "weekly_highlights": "Slides are future-facing and should promote the next planning window before transportation decisions are made. Prioritize major concerts, sports-friction windows, nightlife, holiday destinations, and strong evening events. Maximum 4–6 rider-facing events. Standalone items must include venue/location.",
-    "venue_watch": "Keep forward-looking relationship/nightlife venue intelligence in the JSON, including future events beyond the slide window. Under a venue header, do not repeat the venue name. Preserve recurring pickup anchors in Norman/Campus Corner, Yukon/Mustang, downtown OKC, and relationship venues.",
-    "featured_this_weekend": "Focus on the Friday–Sunday weekend inside the future planning window. Favor nightlife, live music, relationship venues, major concerts, holiday experiences, and strong ride-demand after dark. Maximum 4–6 items.",
-    "sports_schedule": "Keep forward-looking sports schedules in the JSON. For rider-facing slides, select only games on or after week_start, prioritizing Thunder home games and OU home football. Campus Corner home-game activity should be treated as a major Norman pickup window.",
-    "coming_up": "Keep high-value future events beyond the primary planning window, especially major concerts, Thunder home games, Christmas/holiday destinations, NYE activity, nightlife, and relationship-venue events.",
-    "expired_cleanup": "Remove expired slide-facing events from current sections. Preserve useful future schedules and recurring venue intelligence.",
-    "single_owner": "A slide-window event should have one primary slide-section owner to reduce repetition across What's Hot, Featured Weekend, Venue Hotlist, and Metro Sports.",
-    "build_cycle": "Build during the current week so riders see the following Sunday–Sunday planning window early enough to plan transportation.",
-    "crawl_priority": "Always prioritize Paycom Center, Riverwind Casino, Grand Casino Resort, The Criterion, Tower Theatre, Mooney's at Hollywood Corners, Campus Corner/Downtown Norman, Yukon/Mustang nightlife, The Alley, Chrome Pony, Brickhouse Saloon, One-52, JoJo's, Cowboys OKC, Okie State Room, Beer City Music Hall, Diamond Ballroom, The Jones Assembly, Zoo Amphitheatre, and major seasonal/holiday destinations."
+    "around_the_metro": "Current week only. Maximum 4–6 rider-facing events.",
+    "venue_hotlist": "Relationship venues with current events only.",
+    "featured_this_weekend": "Major entertainment draws for the upcoming weekend.",
+    "metro_sports": "Rider-focused sports headlines only.",
+    "coming_up": "Next 30 days only unless specifically designated.",
+    "expired_cleanup": "Remove all expired dated events during weekly refresh."
   },
-  "weekly_highlights": [
-    "December 13 — Oklahoma City Thunder vs Toronto Raptors @ Paycom Center, 2:30 PM",
-    "December 16 — Oklahoma City Thunder vs Sacramento Kings @ Paycom Center, 7 PM",
-    "December 13 — Norman Christmas Holiday Parade @ Downtown Norman, 6 PM",
-    "December 18 — Boyz II Men @ Riverwind Casino, 8 PM",
-    "December 18 — Grupo Duelo @ The Criterion, 8 PM",
-    "December 19 — R&B ONLY LIVE @ The Criterion, 7:30 PM (18+)"
+
+  "around_the_metro": [
+    "July 13–17 — International Finals Youth Rodeo @ Heart of Oklahoma Expo Center (Shawnee)",
+    "July 18 — Brothers Osborne @ Grand Casino Resort (Shawnee)",
+    "July 18 — College Night @ Brickhouse Saloon (Shawnee)",
+    "July 19 — FIFA World Cup Final watch-party activity across the metro"
   ],
-  "venue_watch": {
-    "Mooney's at Hollywood Corners": {
-      "special": [],
-      "regular": [
-        "Monday — Open Mic Night with Tyler Lee, 7 PM",
-        "Tuesday — Acoustic Tuesday hosted by Aaron Wall",
-        "Wednesday — Karaoke, 9 PM",
-        "Thursday — Bingo, 7:30 PM; Karaoke, 9 PM",
-        "Friday + Saturday — Live music, 8 PM–midnight; $5 cover starts 7:30 PM",
-        "Sunday — Karaoke, 8:30 PM"
-      ]
-    },
-    "Brickhouse Saloon": {
-      "special": [],
-      "regular": [
-        "Wednesday — SINGO, 9 PM (21+)",
-        "Thursday — BINGO, 6 PM (21+)",
-        "Friday — DJ / weekend nightlife",
-        "Saturday — DJ / weekend nightlife",
-        "Sunday — Free Pool all day"
-      ]
-    },
-    "Grand Casino Resort": {
+
+  "venue_hotlist": {
+    "Hollywood Corners": {
       "special": [
-        "December 18 — Tommy Joe Smith, Fire & Ice Stage, 9–11 PM",
-        "December 19 — Dustin Pittsley, Fire & Ice Stage, 9–11 PM",
-        "December 26 — Rachel & Griffin, Fire & Ice Stage, 9–11 PM"
+        "Weekly live music, songwriter nights, and community events."
       ],
       "regular": [
-        "Major concerts and casino entertainment",
-        "Fire & Ice Stage — live music Friday and Saturday nights, 9–11 PM"
+        "Thursday Singer/Songwriter + Hot Rod Night",
+        "Sunday Solo Sundays"
       ]
     },
-    "Riverwind Casino": {
+
+    "Brickhouse Saloon": {
       "special": [
-        "December 18 — Boyz II Men, 8 PM",
-        "December 31 — NYE Midnight Royale, 8:30 PM",
-        "January 15, 2027 — Gary LeVox, 8 PM",
-        "January 30, 2027 — Shenandoah, 8 PM",
-        "February 5, 2027 — Kansas, 8 PM",
-        "February 13, 2027 — Aaron Lewis & The Stateliners, 8 PM",
-        "February 19, 2027 — Scotty McCreery, 8 PM",
-        "April 16, 2027 — Tracy Lawrence, 8 PM",
-        "May 21, 2027 — SLASH, 8 PM",
-        "September 26, 2027 — Jimmy Carr: Killing Jokes, 7 PM; ages 16+"
+        "July 18 — College Night (21+)",
+        "July 25 — Birthday Bash"
+      ],
+      "regular": [
+        "Thursday Bingo",
+        "Weekend nightlife"
+      ]
+    },
+
+    "Grand Casino Resort": {
+      "special": [
+        "July 18 — Brothers Osborne"
       ],
       "regular": [
         "Major concerts and casino entertainment"
       ]
     },
+
+    "Riverwind Casino": {
+      "special": [],
+      "regular": [
+        "Major concerts and casino entertainment"
+      ]
+    },
+
     "The Jones Assembly": {
       "special": [],
       "regular": [
         "Live music, brunch, patio, and West Village nightlife"
       ]
     },
+
     "The Alley": {
       "special": [],
       "regular": [
-        "Friday and Saturday live music",
-        "South OKC nightlife"
+        "Weekend live music and South OKC nightlife"
       ]
     },
+
     "Libby's Cafe": {
-      "special": [
-        "December 19 — Trenton Fletcher",
-        "December 31 — Gage Wilkerson & The Young Guns, New Year's Eve"
-      ],
-      "regular": [
-        "Wednesday — Open Mic, 7 PM",
-        "Friday — Karaoke, 9:30 PM",
-        "Upstairs Patio & Bar — Tuesday–Friday, 4 PM to close",
-        "Upstairs Patio & Bar — Saturday, noon to close",
-        "Live music/events throughout the week when scheduled"
-      ]
-    },
-    "Royal Bavaria": {
       "special": [],
       "regular": [
-        "Biergarten open daily, 5–9:30 PM, weather permitting",
-        "Reservations recommended; walk-ins welcome"
+        "Weekend dining and entertainment in Goldsby"
       ]
-    },
-    "The Historic Ritz": {
-      "special": [],
-      "regular": [
-        "Historic downtown Shawnee live entertainment venue"
-      ]
-    },
-    "Music Unlimited": {
-      "special": [],
-      "regular": [
-        "Live music and community entertainment in Shawnee"
-      ]
-    },
-    "Okie State Room": {
-      "special": [
-        "December 31 — Countdown to 2027! All-Ages NYE Bash, 8 PM"
-      ],
-      "regular": [
-        "All ages",
-        "Family friendly",
-        "Non-smoking",
-        "Full bar",
-        "Live music and community events in Harrah"
-      ]
-    },
-    "Skydance Brewing Co.": {
-      "special": [],
-      "regular": []
-    },
-    "Black Hawk Casino": {
-      "special": [],
-      "regular": [
-        "Casino entertainment and live music"
-      ]
-    },
-    "Campus Corner District": {
-      "special": [],
-      "regular": [
-        "OU home game days — free shuttle service between Downtown Norman and Campus Corner with free Downtown parking",
-        "OU home game days — free VisitNorman golf-cart shuttle between Downtown Norman and Campus Corner",
-        "The Deli — live music seven nights a week",
-        "Othello's — weekly live music / Campus Corner nightlife"
-      ]
-    },
-    "Cowboys OKC": {
-      "special": [],
-      "regular": [
-        "Thursday — Ladies Night",
-        "Friday — Live bull riding",
-        "Friday — Line-dance lessons, 9–10 PM",
-        "Saturday — Live bull riding",
-        "Saturday — Line-dance lessons, 9–10 PM",
-        "Open Thursday–Saturday, 8 PM–2 AM; 21+"
-      ]
-    },
-    "Roadhouse": {
-      "special": [],
-      "regular": [
-        "Recurring live music",
-        "Recurring karaoke-style entertainment",
-        "Pool and darts",
-        "Neighborhood bar / late-night hangout"
-      ]
-    },
-    "The Lokal Yukon": {
-      "special": [],
-      "regular": [
-        "Thursday — Live music, 6–9 PM",
-        "Saturday — Live music, 6–9 PM"
-      ]
-    },
-    "Grady's 66 Pub": {
-      "special": [],
-      "regular": [
-        "Rotating live music and Red Dirt/country/rock shows",
-        "Pool and sports-bar atmosphere"
-      ]
-    },
-    "40 WEST Bar & Grill": {
-      "special": [],
-      "regular": [
-        "Frequent karaoke nights",
-        "Frequent live music and entertainment"
-      ]
-    },
-    "Club Keno": {
-      "special": [],
-      "regular": [
-        "Wednesday–Sunday — Karaoke",
-        "Pool and darts"
-      ]
-    },
-    "Cookie's on Western": {
-      "special": [],
-      "regular": [
-        "Nightly karaoke"
-      ]
-    },
-    "Kat's Tavern": {
-      "special": [],
-      "regular": [
-        "Wednesday — Karaoke, 9 PM",
-        "Thursday — Karaoke, 9 PM",
-        "Friday — Karaoke, 9 PM"
-      ]
-    },
-    "Vortex Alley Brewing - Shawnee": {
-      "special": [],
-      "regular": [
-        "Recurring SINGO followed by karaoke",
-        "Community taproom events and live entertainment"
-      ]
-    },
-    "Watering Hole Saloon": {
-      "special": [],
-      "regular": [
-        "Recurring karaoke",
-        "Pool and neighborhood-bar nightlife"
-      ]
-    },
-    "Theopolis Social Club": {
-      "special": [],
-      "regular": [
-        "Recurring live music when weather permits",
-        "Game watch parties and community events"
-      ]
-    },
-    "Thunderbird Casino Shawnee": {
-      "special": [],
-      "regular": [
-        "Recurring live music",
-        "Weekly karaoke",
-        "Casino promotions and themed entertainment"
-      ]
-    },
-    "Tower Theatre": {
-      "special": [
-        "December 17 — Kaitlin Butts: Hello, Honky Tonk Tour with Meels, 8 PM",
-        "December 18 — A Night of Vince Guaraldi Christmas with Kendrik McKinney Jazz Trio, 7 PM",
-        "December 19 — Bingo Loco, 7:30 PM; 21+",
-        "December 21 — Oklahoma Dreaming: The FLM Story",
-        "December 26 — Soft Hands",
-        "December 31 — Uptown Get Down NYE"
-      ],
-      "regular": []
-    },
-    "Oklahoma Opry": {
-      "special": [],
-      "regular": [
-        "Most Saturday nights — Oklahoma's Official Country Music Show @ ACM@UCO, 25 S Oklahoma Ave, Bricktown"
-      ]
-    },
-    "Zoo Amphitheatre": {
-      "special": [],
-      "regular": []
-    },
-    "The Criterion": {
-      "special": [
-        "December 18 — Grupo Duelo: Gravedad US Tour 2026, 8 PM",
-        "December 19 — R&B ONLY LIVE, 7:30 PM; 18+",
-        "December 27 — Cirque Musica Holiday Wonderland, 3 PM"
-      ],
-      "regular": []
-    },
-    "JoJo's Bar & Grill - Yukon": {
-      "special": [],
-      "regular": [
-        "Weekend nightlife / live entertainment when scheduled"
-      ]
-    },
-    "Chrome Pony Bar - Mustang": {
-      "special": [],
-      "regular": [
-        "Tuesday — Karaoke with David, 8 PM",
-        "Wednesday — Music Bingo + Whiskey Weiner Night, 7–9 PM",
-        "Thursday — Industry Night, 10 PM to close; happy hour prices for industry workers",
-        "Friday — Karaoke, 8 PM",
-        "Select Friday + Saturday nights — Live bands"
-      ]
-    },
-    "One-52 Bar & Grill - Mustang": {
-      "special": [],
-      "regular": [
-        "Monday — Trivia, 7:30–9 PM",
-        "Wednesday — Free Pool + Karaoke",
-        "Thursday — Free Poker, 7 PM",
-        "Friday — Live Music, 9 PM",
-        "Saturday — Free Poker + Karaoke",
-        "Sunday — Free Pool"
-      ]
-    },
-    "Beer City Music Hall": {
-      "special": [],
-      "regular": []
-    },
-    "Bricktown Comedy Club": {
-      "special": [],
-      "regular": []
-    },
-    "Diamond Ballroom": {
-      "special": [
-        "January 16, 2027 — Smells Like Nirvana, doors 7 PM; show 7:30 PM",
-        "January 29, 2027 — Dad Rock Night, doors 7 PM; show 8 PM",
-        "February 12, 2027 — Alexandra Kay: The One Woman Show, doors 7 PM; show 8 PM",
-        "March 27, 2027 — Insider: A Tribute to Tom Petty, doors 7 PM; show 8 PM",
-        "April 2, 2027 — Pecos & The Rooftops, doors 7 PM; show 8 PM"
-      ],
-      "regular": []
-    },
-    "Paycom Center": {
-      "special": [
-        "December 13 — Oklahoma City Thunder vs Toronto Raptors, 2:30 PM",
-        "December 16 — Oklahoma City Thunder vs Sacramento Kings, 7 PM",
-        "December 22 — Oklahoma City Thunder vs Detroit Pistons, 7 PM",
-        "December 28 — OKC Blue vs Salt Lake City Stars, 7 PM",
-        "December 29 — Oklahoma City Thunder vs Milwaukee Bucks, 7 PM",
-        "December 30 — OKC Blue vs Salt Lake City Stars, 7 PM",
-        "December 31 — Oklahoma City Thunder vs Miami Heat, 7 PM"
-      ],
-      "regular": []
-    },
-    "Plaza District": {
-      "special": [],
-      "regular": []
-    },
-    "OKC Fair Park": {
-      "special": [
-        "Through January 3 — The Light Park drive-through holiday light show"
-      ],
-      "regular": []
-    },
-    "Shawnee Fall / Halloween Events": {
-      "special": [],
-      "regular": []
-    },
-    "Oklahoma Baptist University": {
-      "special": [],
-      "regular": []
-    },
-    "Heartwood Park / OAK": {
-      "special": [],
-      "regular": [
-        "Live After 5 concert series on select Fridays"
-      ]
-    },
-    "Katt's Cove": {
-      "special": [],
-      "regular": [
-        "Monday — Karaoke Battles & Trivia, 8–10 PM"
-      ]
-    },
-    "Redneck Dance Hall OKC": {
-      "special": [],
-      "regular": []
-    },
-    "Civic Center Music Hall": {
-      "special": [
-        "December 13 — Oklahoma City Ballet's The Nutcracker, 1 PM and 5 PM",
-        "December 17 — The Nutcracker, 7 PM",
-        "December 18 — The Nutcracker, 7 PM",
-        "December 19 — The Nutcracker, 2 PM and 7 PM",
-        "December 19 — The Nutcracker Tea, 4–6 PM",
-        "December 20 — The Nutcracker, 1 PM and 5 PM",
-        "December 21 — The Nutcracker sensory-friendly performance, 2 PM"
-      ],
-      "regular": [
-        "Major Broadway, performing-arts, and touring productions in downtown OKC"
-      ]
-    },
-    "Red Earth Art Center": {
-      "special": [
-        "Through January 1 — Red Earth TreeFest"
-      ],
-      "regular": []
-    },
-    "Bricktown / Downtown OKC": {
-      "special": [],
-      "regular": [
-        "Downtown nightlife, arena/concert traffic, seasonal events, and Bricktown entertainment"
-      ]
-    },
-    "Oklahoma City Zoo": {
-      "special": [
-        "Through January 3 — Safari Lights, nightly 5:30–11 PM"
-      ],
-      "regular": []
-    },
-    "Downtown Norman": {
-      "special": [
-        "December 13 — Miss Brown to You Holiday Concert at The Depot, 7–9 PM",
-        "December 18 — The Depot Holiday Comedy Variety Show, 7 PM"
-      ],
-      "regular": [
-        "Downtown Norman dining, bars, arts, and event activity near Campus Corner"
-      ]
-    },
-    "OU Campus / Norman": {
-      "special": [],
-      "regular": []
-    },
-    "Yukon Seasonal Events": {
-      "special": [
-        "Through January 1 — Christmas in the Park",
-        "Through January 3 — Yukon Ice Rink at Chisholm Trail Park",
-        "December 17 — Sounds of the Season, 7:30–9:30 PM; Zach Daniels and the Oklahoma Metropolitan Orchestra"
-      ],
-      "regular": []
-    },
-    "Henry Hudson's Pub - Yukon": {
-      "special": [],
-      "regular": [
-        "Late-night Yukon bar / pickup anchor; open until 2 AM"
-      ]
-    },
-    "Scissortail Park": {
-      "special": [
-        "December 13 — SPARKLE Holiday Walk, 5:30–9:30 PM",
-        "December 18–20 — SPARKLE Holiday Walk, 5:30–9:30 PM",
-        "December 21–January 4 — SPARKLE Holiday Walk continues on expanded holiday schedule"
-      ],
-      "regular": [
-        "Downtown park events, festivals, concerts, and seasonal evening attractions"
-      ]
-    },
-    "Remington Park / Classic Christmas": {
-      "special": [
-        "Through December 28 — Classic Christmas with holiday lights, ice skating, snow tubing, food/drinks, live entertainment, and Santa"
-      ],
-      "regular": []
-    },
-    "Downtown in December": {
-      "special": [
-        "Through January 31 — Devon Ice Rink at Myriad Botanical Gardens",
-        "Through December 20 — Holiday Pop-Up Shops in Midtown, Friday–Sunday",
-        "Through December 31 — Merry Midtown"
-      ],
-      "regular": [
-        "Seasonal downtown holiday events and attractions"
-      ]
-    },
-    "OKANA": {
-      "special": [
-        "Every Saturday in December — Holiday Village, 5–9 PM",
-        "Every Saturday in December — Ice skating from 1 PM",
-        "Every Saturday in December — Very Merry Saturdays with Santa, gingerbread activities, skating, and Holiday Village",
-        "Every Friday and Saturday in December — Pajama Hour, 8–9 PM"
-      ],
-      "regular": []
-    },
-    "The Magical Mile": {
-      "special": [
-        "Through January 3 — The Magical Mile holiday light experience"
-      ],
-      "regular": []
-    },
-    "Lyric Theatre": {
-      "special": [
-        "Through December 26 — A Christmas Carol"
-      ],
-      "regular": [
-        "Seasonal and theatrical productions in the Plaza District"
-      ]
-    },
-    "Wells Christmas Tree Farm - Norman": {
-      "special": [
-        "December 19 — Elf Outdoor Movie Night, 6 PM; movie check-in 4 PM"
-      ],
-      "regular": [
-        "Christmas tree season begins November 21"
-      ]
-    },
-    "Norman Holiday Events": {
-      "special": [
-        "December 11 — Winterfest, 6–9 PM; holiday market, tree lighting, drone show, and holiday activities",
-        "December 13 — Norman Christmas Holiday Parade, 6 PM; Main Street from Pickard Ave to James Garner Ave"
-      ],
-      "regular": []
-    },
-    "Sooner Mall - Norman": {
-      "special": [
-        "Through December 24 — Santa photos",
-        "Through December 15 — Pet Night with Santa on Mondays and Tuesdays, 4–7 PM"
-      ],
-      "regular": [
-        "Norman mall / holiday shopping pickup anchor"
-      ]
-    },
-    "Penn Square Mall": {
-      "special": [
-        "Through December 24 — Santa photos"
-      ],
-      "regular": [
-        "Major OKC shopping / holiday pickup anchor"
-      ]
-    },
-    "Shoppes at Northpark": {
-      "special": [
-        "Through December 24 — Santa photos",
-        "December 15 — Pet Photo Day",
-        "December 19 — Grinch Day"
-      ],
-      "regular": [
-        "North OKC holiday shopping / dining pickup anchor"
-      ]
-    },
-    "Miracle at Social Capital": {
-      "special": [
-        "December 13–14 — Christmas-themed pop-up cocktail bar, open until 1 AM",
-        "December 18–21 — Christmas-themed pop-up cocktail bar, open until 1 AM"
-      ],
-      "regular": [
-        "Seasonal holiday cocktail and mocktail pop-up at 517 S Hudson Ave"
-      ]
-    },
-    "First Americans Museum": {
-      "special": [
-        "December 20 — Winter Solstice Celebration, 3–6 PM"
-      ],
-      "regular": []
-    },
-    "National Cowboy & Western Heritage Museum": {
-      "special": [
-        "December 6 — Deck the Hall, 5–8 PM; Bob Wills' Texas Playboys, dinner, dancing, Santa, and holiday shopping"
-      ],
-      "regular": []
-    },
-    "OCCC Visual and Performing Arts Center": {
-      "special": [
-        "December 11–13 — RACE's Hip Hop Nutcracker",
-        "December 11 — Hip Hop Nutcracker, 7:30 PM",
-        "December 12 — Hip Hop Nutcracker, 2 PM and 7:30 PM",
-        "December 13 — Hip Hop Nutcracker, 2 PM"
-      ],
-      "regular": []
-    },
-    "Crest on Ice - Norman": {
-      "special": [
-        "Through January 3 — Crest on Ice outdoor holiday rink"
-      ],
-      "regular": []
-    },
-    "Mustang Holiday Events": {
-      "special": [
-        "December 9 — Christmas Party with Santa for adults 18+, 10 AM",
-        "December 12 — Breakfast with Santa, morning reservation slots",
-        "December 12 — Parent's Night Out: Christmas Movie Party, 6–10 PM"
-      ],
-      "regular": []
-    },
-    "OAK OKC": {
-      "special": [
-        "Through January 17 — OAK on Ice, daily 11 AM–10 PM",
-        "December 13 — Selfies with Santa, 2–8 PM",
-        "December 17–20 — Selfies with Santa, 2–8 PM"
-      ],
-      "regular": [
-        "Heartwood Park holiday destination with dining, shopping, and seasonal activities"
-      ]
-    },
-    "Sooner Theatre": {
-      "special": [
-        "December 13 — Elf The Musical",
-        "December 18–20 — Elf The Musical"
-      ],
-      "regular": []
-    },
-    "Moore Holiday Events": {
-      "special": [
-        "December 12 — Old Town Christmas Parade of Lights, 6 PM; street closures begin around 5:45 PM",
-        "Through January 1 — Christmas Light Show at The Station, nightly 6–10 PM"
-      ],
-      "regular": []
     }
   },
+
   "featured_this_weekend": [
-    "December 17 — Kaitlin Butts with Meels @ Tower Theatre, 8 PM",
-    "December 18 — A Night of Vince Guaraldi Christmas @ Tower Theatre, 7 PM",
-    "December 18 — Tommy Joe Smith @ Grand Casino Fire & Ice Stage, 9–11 PM",
-    "December 18 — The Depot Holiday Comedy Variety Show @ The Depot, Norman, 7 PM",
-    "December 19 — Bingo Loco @ Tower Theatre, 7:30 PM (21+)",
-    "December 19 — Dustin Pittsley @ Grand Casino Fire & Ice Stage, 9–11 PM"
+    "July 18 — Brothers Osborne @ Grand Casino Resort",
+    "July 18 — College Night @ Brickhouse Saloon",
+    "July 18 — International Finals Youth Rodeo continues in Shawnee",
+    "July 19 — FIFA World Cup Final watch parties"
   ],
-  "sports_schedule": {
-    "Oklahoma City Comets": [],
-    "Oklahoma Sooners Football": [],
-    "USA Softball": [],
-    "Special Sporting Events": [],
-    "Metro Sports News": [
-      "OKC United announced as Oklahoma City’s USL Championship soccer team; debut planned for 2028"
-    ],
-    "OBU Sports": [],
-    "Fairs & Festivals": [],
-    "Oklahoma City Thunder": [
-      "December 13 — vs Toronto @ Paycom Center, 2:30 PM",
-      "December 16 — vs Sacramento @ Paycom Center, 7 PM",
-      "December 22 — vs Detroit @ Paycom Center, 7 PM",
-      "December 25 — at Minnesota (Christmas Day)",
-      "December 29 — vs Milwaukee @ Paycom Center, 7 PM",
-      "December 31 — vs Miami @ Paycom Center, 7 PM",
-      "January 2, 2027 — vs Utah @ Paycom Center, 7 PM",
-      "January 3, 2027 — vs Sacramento @ Paycom Center",
-      "January 13, 2027 — vs Houston @ Paycom Center",
-      "January 15, 2027 — vs Utah @ Paycom Center",
-      "January 17, 2027 — vs Portland @ Paycom Center",
-      "January 22, 2027 — vs Memphis @ Paycom Center",
-      "January 28, 2027 — vs Memphis @ Paycom Center",
-      "January 30, 2027 — vs Denver @ Paycom Center",
-      "January 31, 2027 — vs Chicago @ Paycom Center",
-      "February 5, 2027 — vs Indiana @ Paycom Center",
-      "February 7, 2027 — vs New York @ Paycom Center",
-      "February 9, 2027 — vs Portland @ Paycom Center",
-      "February 11, 2027 — vs San Antonio @ Paycom Center",
-      "February 13, 2027 — vs Philadelphia @ Paycom Center",
-      "February 15, 2027 — vs Orlando @ Paycom Center",
-      "February 17, 2027 — vs Boston @ Paycom Center",
-      "March 2, 2027 — vs Minnesota @ Paycom Center",
-      "March 8, 2027 — vs Dallas @ Paycom Center",
-      "March 14, 2027 — vs San Antonio @ Paycom Center",
-      "March 16, 2027 — vs Charlotte @ Paycom Center",
-      "March 17, 2027 — vs Dallas @ Paycom Center",
-      "March 26, 2027 — vs LA Clippers @ Paycom Center",
-      "April 1, 2027 — vs LA Lakers @ Paycom Center",
-      "April 3, 2027 — vs New Orleans @ Paycom Center",
-      "April 8, 2027 — vs Golden State @ Paycom Center",
-      "April 9, 2027 — vs Golden State @ Paycom Center"
-    ],
-    "Oklahoma Sooners Women's Basketball": [
-      "December 21, 2026 — vs Louisiana Monroe @ home",
-      "January 3, 2027 — vs Missouri @ home",
-      "January 7, 2027 — vs Georgia @ home",
-      "January 24, 2027 — vs Kentucky @ home",
-      "January 28, 2027 — vs Vanderbilt @ home",
-      "February 4, 2027 — vs Alabama @ home",
-      "February 8, 2027 — vs South Carolina @ home",
-      "February 21, 2027 — vs Auburn @ home",
-      "February 25, 2027 — vs Texas @ home"
-    ],
-    "Oklahoma City Blue": [
-      "December 28 — vs Salt Lake City Stars @ Paycom Center, 7 PM",
-      "December 30 — vs Salt Lake City Stars @ Paycom Center, 7 PM"
-    ]
-  },
+
+  "metro_sports": [
+    "⚾ Oklahoma City Comets summer baseball",
+    "⚽ FIFA World Cup Final — July 19",
+    "🏈 OU football season is getting closer",
+    "🇺🇸 Oklahoma City preparing for LA 2028 Olympic events"
+  ],
+
   "coming_up": [
-    "December 11 — Winterfest @ Downtown Norman, 6–9 PM",
-    "December 12 — Old Town Christmas Parade of Lights @ Old Town Moore, 6 PM",
-    "December 13 — Norman Christmas Holiday Parade @ Downtown Norman, 6 PM",
-    "December 21 — Oklahoma Dreaming: The FLM Story @ Tower Theatre",
-    "December 22 — Oklahoma City Thunder vs Detroit Pistons @ Paycom Center, 7 PM",
-    "December 26 — Soft Hands @ Tower Theatre",
-    "December 27 — Cirque Musica Holiday Wonderland @ The Criterion, 3 PM",
-    "December 29 — Oklahoma City Thunder vs Milwaukee Bucks @ Paycom Center, 7 PM",
-    "December 31 — Oklahoma City Thunder vs Miami Heat @ Paycom Center, 7 PM",
-    "December 31 — NYE Midnight Royale @ Riverwind Casino, 8:30 PM",
-    "December 31 — Uptown Get Down NYE @ Tower Theatre",
-    "December 31 — Countdown to 2027! All-Ages NYE Bash @ Okie State Room, 8 PM",
-    "December 31 — Gage Wilkerson & The Young Guns @ Libby's Cafe, New Year's Eve"
+    "July 21 — The Black Keys @ OKC Zoo Amphitheatre",
+    "July 23 — BINGO for Babies @ Grand Casino Resort",
+    "July 25 — Brickhouse Birthday Bash",
+    "Late July — Continued International Finals Youth Rodeo activities conclude",
+    "Early August — OU move-in season begins",
+    "August 7–8 — FireLake FireFlight Balloon Festival",
+    "August 7–8 — Roy LeBlanc Invitational Rodeo",
+    "August 17–18 — OU First-Year Move-In",
+    "August 19–23 — Camp Crimson",
+    "September 18–20 — OU Family Weekend"
   ]
 }
